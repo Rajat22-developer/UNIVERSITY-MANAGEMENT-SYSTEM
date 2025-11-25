@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - UMS</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2 class="side-title">Admin Panel</h2>
+    <a class="active" href="adminDashboard.html">Dashboard</a>
+    <a href="manageStudents.html">Manage Students</a>
+    <a href="manageFaculty.html">Manage Faculty</a>
+    <a onclick="logout()" class="logout-btn">Logout</a>
+</div>
+
+<div class="content">
+    <h1>Welcome, Admin 👋</h1>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Total Students</h3>
+            <p id="studentCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Faculty</h3>
+            <p id="facultyCount">0</p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

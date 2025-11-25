@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manage Students - UMS</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <div class = "a1"><button ><a href="adminDashboard.html" style = "text-decoration: none;"></a>Dashboard</button></div>
+    <div class = "a2"><button ><a class="active" style = "text-decoration: none;" href="manageStudents.html" ></a>Manage Students</button></div>
+    <div class = "a3"><button ><a href="manageFaculty.html" style = "text-decoration: none;"></a>Manage Faculty</button></div>
+    <div><button class = "a4"><a onclick="logout()" class="logout-btn">Logout</a></button></div>
+    
+</div>
+
+<div class="content">
+    <h1>Manage Students</h1>
+
+    <div class="form-box">
+        <h3>Add Student</h3>
+        <input class = "studentname" type="text" id="stuName" placeholder="Enter Student Name">
+        <input class = "studentroll" type="text" id="stuRoll" placeholder="Enter Roll Number">
+        <button onclick="addStudent()" class="btn student-btn">Add Student</button>
+        <p id="stuError" class="error-msg"></p>
+    </div>
+
+    <h3 style="margin-top: 25px;">Students List</h3>
+
+    <table class="data-table" id="stuTable">
+        <tr>
+            <th>Name</th>
+            <th>Roll No.</th>
+            <th>Action</th>
+        </tr>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

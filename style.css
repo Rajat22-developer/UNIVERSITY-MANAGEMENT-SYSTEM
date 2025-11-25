@@ -1,0 +1,161 @@
+/* General Styling */
+* { margin: 0; padding: 0; font-family: Arial, sans-serif; 
+}
+
+.home-body {
+    background:"GALGA.jpg";
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.4); /* 0.4 = 40% transparent black */
+    background-blend-mode: darken;
+}
+
+
+.header {
+    text-align: center;
+    color: black;
+    margin-top: 150px;
+    margin-bottom: 60px;
+    font-size: 24px;
+    
+    
+}
+.header p{
+    margin-top: 6px;
+}
+.header h1 {
+    font-size: 70px;
+    text-shadow: 2px 3px 6px rgba(0,0,0,0.3);
+    font-family: rubik;
+    
+}
+
+/* Buttons */
+.role-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.btn {
+    width: 250px;
+    padding: 12px;
+    font-size: 18px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.admin-btn { background: #34495e; }
+.student-btn { background: #1abc9c; }
+.faculty-btn { background: #c0392b; }
+.about-btn { background: #6c5ce7; }
+
+.btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* Modal About Popup */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+}
+.modal-content {
+    background: #fff;
+    width: 450px;
+    padding: 25px;
+    border-radius: 10px;
+    animation: popup 0.3s ease-in-out;
+}
+.close-btn {
+    float: right;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@keyframes popup {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+body {
+            background-image: url("GALGA.jpg");
+background-size: cover;        /* Keeps proportion, covers whole screen */
+background-position: center;   /* Keeps focus in center */
+background-repeat: no-repeat;  /* Avoid repeating */
+background-attachment: fixed;  /* Gives a stable fixed background */
+
+        }
+        .secondtitle{
+            font-size: 60px;
+        }
+/* Login Page Styling */
+.login-body {
+    background: linear-gradient(135deg, #2c3e50, #4ca1af);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    display: block;
+    background: #ffffff;
+    
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    text-align: center;
+    
+    margin-right: 4px;
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+    display: block;
+}
+
+.login-box input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #777;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+.error-msg {
+    color: red;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #2980b9;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.loginsuccess{
+    display: block;
+}
+

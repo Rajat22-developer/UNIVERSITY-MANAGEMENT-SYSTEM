@@ -1,0 +1,111 @@
+/* Manage Pages Form Styling */
+.form-box {
+    background: #ecf0f1;
+    width: 60%;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+    align-items: center;
+    justify-content: center;
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
+.form-box input {
+    width: 95%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #888;
+}
+
+/* Table Styling */
+.data-table {
+    width: 80%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.data-table th {
+    background: #34495e;
+    color: white;
+    padding: 12px;
+}
+
+.data-table td {
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #bbb;
+}
+
+.data-table tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+.delete-btn {
+    background: #e74c3c;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+}
+.delete-btn:hover {
+    background: #c0392b;
+}
+.content{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.sidebar{
+    background-color: grey;
+    height: 100px;
+
+}
+.admindash{
+    margin-right: 4px;
+    text-align: center;
+    align-content: center;
+    margin-top: 50px;
+}
+.a1{
+    margin-top: 35px;
+    margin-right: 20px;
+    border: none;
+    background-color: grey;
+    color: black;
+    font-size: 20px;
+}
+.a1:hover{
+    background-color: #36454F;
+    width: 110px;
+    height: 40px;
+
+}
+.a2{
+    margin-top: 35px;
+    margin-right: 20px;
+    border: none;
+    background-color: grey;
+    color: black;
+    font-size: 20px;
+}
+.a3{
+    margin-top: 35px;
+    margin-right: 20px;
+    border: none;
+    background-color: grey;
+    color: black;
+    font-size: 20px;
+}
+.a4{
+    margin-top: 35px;
+    margin-right: 20px;
+    border: none;
+    background-color: grey;
+    color: black;
+    font-size: 20px;
+    cursor: pointer ;
+}

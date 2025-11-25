@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>University Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-body">
+
+    <div class="header">
+        <h1>GALGOTIAS UNIVERSITY</h1>
+        <p class = "secondtitle">Empowering Education Through Technology</p>
+    </div>
+
+    <div class="role-container">
+        <button class="btn admin-btn" onclick="location.href='adminLogin.html'">
+            Admin Login
+        </button>
+
+        <button class="btn student-btn" onclick="location.href='studentLogin.html'">
+            Student Login
+        </button>
+
+        <button class="btn faculty-btn" onclick="location.href='facultyLogin.html'">
+            Faculty Login
+        </button>
+
+        <button class="btn about-btn" onclick="showAbout()">
+            About University
+        </button>
+    </div>
+
+    <!-- About University Popup Modal -->
+    <div id="aboutModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="hideAbout()">&times;</span>
+            <h2>About Our University</h2>
+            <p>
+                Our University is dedicated to providing high-quality education
+                and fostering innovation through advanced teaching frameworks
+                and world-class facilities.
+            </p>
+            <p>
+                With multiple departments including Engineering, Science,
+                Management, Arts & more — we help students shape a brighter future.
+            </p>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
