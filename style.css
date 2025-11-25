@@ -1,4 +1,4 @@
-/* General Styling */
+
 * { margin: 0; padding: 0; font-family: Arial, sans-serif; 
 }
 
@@ -9,7 +9,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    background-color: rgba(0, 0, 0, 0.4); /* 0.4 = 40% transparent black */
+    background-color: rgba(0, 0, 0, 0.4); 
     background-blend-mode: darken;
 }
 
@@ -33,7 +33,7 @@
     
 }
 
-/* Buttons */
+
 .role-container {
     display: flex;
     flex-direction: column;
@@ -63,7 +63,7 @@
     opacity: 0.9;
 }
 
-/* Modal About Popup */
+
 .modal {
     display: none;
     position: fixed;
@@ -92,16 +92,16 @@
 
 body {
             background-image: url("GALGA.jpg");
-background-size: cover;        /* Keeps proportion, covers whole screen */
-background-position: center;   /* Keeps focus in center */
-background-repeat: no-repeat;  /* Avoid repeating */
-background-attachment: fixed;  /* Gives a stable fixed background */
+background-size: cover;        
+background-position: center;   
+background-repeat: no-repeat;  
+background-attachment: fixed;  
 
         }
         .secondtitle{
             font-size: 60px;
         }
-/* Login Page Styling */
+
 .login-body {
     background: linear-gradient(135deg, #2c3e50, #4ca1af);
     height: 100vh;
