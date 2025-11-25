@@ -1,4 +1,4 @@
-/* Manage Pages Form Styling */
+
 .form-box {
     background: #ecf0f1;
     width: 60%;
@@ -20,7 +20,7 @@
     border: 1px solid #888;
 }
 
-/* Table Styling */
+
 .data-table {
     width: 80%;
     border-collapse: collapse;
